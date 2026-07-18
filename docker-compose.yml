@@ -1,0 +1,6 @@
+services:
+  imagecrop:
+    build: .
+    ports:
+      - "${PORT:-8000}:8000"
+    restart: unless-stopped
